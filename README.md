@@ -1,3 +1,11 @@
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset=".github/assets/trapd-header-dark.png">
+    <source media="(prefers-color-scheme: light)" srcset=".github/assets/trapd-header-light.png">
+    <img alt="TRAPD" src=".github/assets/trapd-header-dark.png" width="100%">
+  </picture>
+</p>
+
 # TRAPD Network Sensor
 
 > FRITZ!Box users: the deployment profile and remote capture opt-in are distinct.
